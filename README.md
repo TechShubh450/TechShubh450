@@ -31,39 +31,27 @@ I am participating in the **1M1B SustainAI Internship Programme**, where I am le
 - Exploring real-world problem-solving through an interdisciplinary approach.
 - Developing my understanding of how AI and software can be applied to meaningful challenges.
 
-## 🛠️ Tech Stack & Skills
+### 🛠 Tech Stack & Skills
 
-### Programming Languages
-
-```{=html}
+#### Programming Languages
 <p>
-```
-`<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">`{=html}
-`<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C">`{=html}
-```{=html}
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="C" />
 </p>
-```
-### Database
 
-```{=html}
+#### Database
 <p>
-```
-`<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">`{=html}
-`<img src="https://img.shields.io/badge/DBMS-Database%20Fundamentals-6A5ACD?style=for-the-badge" alt="DBMS">`{=html}
-```{=html}
+  <img src="https://shields.io" alt="SQL" />
+  <img src="https://shields.io" alt="DBMS" />
 </p>
-```
-### Tools
 
-```{=html}
+#### Tools
 <p>
-```
-`<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">`{=html}
-`<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">`{=html}
-```{=html}
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+  <img src="https://shields.io" alt="VS Code" />
 </p>
-```
+
 ## 📘 Academic Work
 
 - Python and C programming practicals as part of my BCA coursework.
