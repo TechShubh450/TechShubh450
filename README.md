@@ -1,20 +1,6 @@
-::: {align="center"}
 # Hi, I'm Shubham Srivastava 👋
 
 ### BCA (AI & ML) Student \| 1M1B SustainAI Intern \| Aspiring AI/ML Developer
-
-```{=html}
-<p>
-```
-`<a href="https://www.linkedin.com/in/shubham-srivastava-0a9a57444/">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">`{=html}
-`</a>`{=html} `<a href="https://github.com/TechShubh450">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-TechShubh450-181717?style=for-the-badge&logo=github" alt="GitHub">`{=html}
-`</a>`{=html}
-```{=html}
-</p>
-```
-:::
 
 ------------------------------------------------------------------------
 
@@ -116,6 +102,6 @@ I will add individual project repositories here as I complete and publish them.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+
 ### "Learn consistently. Build practically. Improve every day." 🚀
-:::
+
