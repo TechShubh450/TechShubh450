@@ -34,23 +34,17 @@ I am participating in the **1M1B SustainAI Internship Programme**, where I am le
 ### 🛠 Tech Stack & Skills
 
 #### Programming Languages
-<p>
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="C" />
-</p>
+![Python](https://shields.io)
+![C](https://shields.io)
 
 #### Database
-<p>
-  <img src="https://shields.io" alt="SQL" />
-  <img src="https://shields.io" alt="DBMS" />
-</p>
+![SQL](https://shields.io)
+![DBMS](https://shields.io)
 
 #### Tools
-<p>
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="GitHub" />
-  <img src="https://shields.io" alt="VS Code" />
-</p>
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![VS Code](https://shields.io)
 
 ## 📘 Academic Work
 
@@ -72,14 +66,6 @@ I will add individual project repositories here as I complete and publish them.
 -   Learn machine learning fundamentals and complete a beginner
     project
 
-## 📊 GitHub Statistics
-
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=TechShubh450&show_icons=true&theme=tokyonight&hide_border=true" alt="Shubham's GitHub stats">`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechShubh450&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">`{=html}
-
-`<img src="https://streak-stats.demolab.com?user=TechShubh450&theme=tokyonight&hide_border=true" alt="GitHub streak">`{=html}
-:::
 
 ## 🤝 Connect With Me
 
